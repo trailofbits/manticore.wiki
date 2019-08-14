@@ -75,7 +75,7 @@ you can catch this with a try except block. If it is a permission issue you can 
 If you need to store information between states you should use m.locked_context().
 
 ```Python
-with m.locked_context as context:
+with m.locked_context() as context:
 	context["thing"] = "hello"
 ```
 
