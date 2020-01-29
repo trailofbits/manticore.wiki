@@ -10,6 +10,7 @@
 * Friendly enums and helper methods for solver API ([#584](https://github.com/trailofbits/manticore/issues/584))
 * Standardize workspace output format ([#620](https://github.com/trailofbits/manticore/issues/620))
 * Better handling of exceptions in event handlers ([#628](https://github.com/trailofbits/manticore/issues/628))
+* Hierarchical scheduling domains ([#635](https://github.com/trailofbits/manticore/issues/635))
 * Improve Ctrl+C Handling ([#903](https://github.com/trailofbits/manticore/issues/903))
 * EVM Testcase Replay ([#960](https://github.com/trailofbits/manticore/issues/960)) ([#1262](https://github.com/trailofbits/manticore/issues/1262))
 * Consolidate workspace into single file ([#999](https://github.com/trailofbits/manticore/issues/999))
