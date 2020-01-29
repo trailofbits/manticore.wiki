@@ -11,6 +11,7 @@
 * Standardize workspace output format ([#620](https://github.com/trailofbits/manticore/issues/620))
 * Better handling of exceptions in event handlers ([#628](https://github.com/trailofbits/manticore/issues/628))
 * Hierarchical scheduling domains ([#635](https://github.com/trailofbits/manticore/issues/635))
+* Split up evm.py ([#693](https://github.com/trailofbits/manticore/issues/693))
 * Fine-Grained TerminateState exceptions ([#756](https://github.com/trailofbits/manticore/issues/756))
 * Improve Ctrl+C Handling ([#903](https://github.com/trailofbits/manticore/issues/903))
 * EVM Testcase Replay ([#960](https://github.com/trailofbits/manticore/issues/960)) ([#1262](https://github.com/trailofbits/manticore/issues/1262))
