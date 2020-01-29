@@ -9,4 +9,6 @@
 * Make dynamic linker follow RPATH ([#489](https://github.com/trailofbits/manticore/issues/489))
 * Clean up TempFile usage ([#568](https://github.com/trailofbits/manticore/issues/568))
 * Friendly enums and helper methods for solver API ([#584](https://github.com/trailofbits/manticore/issues/584))
+* Standardize workspace output format ([#620](https://github.com/trailofbits/manticore/issues/620))
 * Better handling of exceptions in event handlers ([#628](https://github.com/trailofbits/manticore/issues/628))
+* Improve Ctrl+C Handling ([#903](https://github.com/trailofbits/manticore/issues/903))
