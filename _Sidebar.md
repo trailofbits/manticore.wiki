@@ -13,5 +13,6 @@
 - [Ethereum Detectors](https://github.com/trailofbits/manticore/wiki/Ethereum-Detectors)
 - [Hacking on Manticore](https://github.com/trailofbits/manticore/wiki/Hacking-on-Manticore)
 - [Python2 to 3 Compatibility Pitfalls](https://github.com/trailofbits/manticore/wiki/Python2-to-3-Compatibility-Pitfalls)
+- [Ideas](https://github.com/trailofbits/manticore/wiki/Ideas
 - [Redis](https://github.com/trailofbits/manticore/wiki/Redis)
 - [Releasing Manticore](https://github.com/trailofbits/manticore/wiki/Releasing-Manticore)
