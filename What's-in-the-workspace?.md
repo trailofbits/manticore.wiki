@@ -31,9 +31,9 @@ After running Manticore, you'll see a `mcore_xxxxxx` directory containing severa
 * user_xxxxxxxx.tx.json - A JSON representation of the transactions
 * global.findings - The results of any detectors that were triggered during execution
 * global.summary - A summary of the code coverage across all states
-* global_<ContractName>.init_asm - The opcodes executed to initialize the contract
+* global_<ContractName>.init_asm - Disassembly of the init bytecode
 * global_<ContractName>.init_visited - Visited instructions during contract initialization
-* global_<ContractName>.runtime_asm - The runtime opcodes of the contract
+* global_<ContractName>.runtime_asm - Disassembly of the runtime bytecode
 * global_<ContractName>.runtime_visited - Visited instructions when the contract is running
 * global_<ContractName>.sol - The solidity source code for the contract
 * global_<ContractName>_init.bytecode - The bytecode executed to initialize the contract
