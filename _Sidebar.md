@@ -7,6 +7,7 @@
     - [How to get throwing path](https://github.com/trailofbits/manticore/wiki/Tutorial:-Getting-Throwing-Path)
     - [How to add constraints](https://github.com/trailofbits/manticore/wiki/Tutorial:-Adding-Constraints)
     - [Exercise](https://github.com/trailofbits/manticore/wiki/Tutorial:-Exercise)
+- [The Manticore Workspace](https://github.com/trailofbits/manticore/wiki/What's-in-the-workspace%3F)
 - [Analysis Design Choices](https://github.com/trailofbits/manticore/wiki/Analysis-Design-Choices)
 - [Analysis Tips](https://github.com/trailofbits/manticore/wiki/Analysis-Tips)
 - [Docker notes](https://github.com/trailofbits/manticore/wiki/Docker-notes)
