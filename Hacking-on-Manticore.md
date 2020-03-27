@@ -23,31 +23,21 @@ The `-e` flag to pip will install the package in "editable" mode. This means you
 
 
 
-You can run the tests with the commands below. The `nosetests` utility is installed automatically by that pip command line and can be used to conveniently run tests.
+You can run the tests with the commands below. The `unittest` module is built-in to python and can be used to conveniently run tests.
 
 ```
 cd manticore
 # all tests
-nosetests
+python -m unittest
 # just one file
-nosetests tests/test_armv7cpu.py
+python -m unittest tests/test_armv7cpu.py
 # just one test class
-nosetests tests/test_armv7cpu.py:Armv7CpuInstructions
+python -m unittest tests/test_armv7cpu.py:Armv7CpuInstructions
 # just one test
-nosetests tests/test_armv7cpu.py:Armv7CpuInstructions.test_mov_imm_min
+python -m unittest tests/test_armv7cpu.py:Armv7CpuInstructions.test_mov_imm_min
 ```
 
-Alternatively, you can invoke tests via `python -m nose`.
-
-
-Moreover, you can invoke multiprocess test invocation via the --processes
-flag. Note, however, that several tests (e.g., tests/test_memdumps.py) require
-longer execution times, thus you need to specify the appropriate timeout
-period via the --process-timeout flag. E.g.,
-
-```
-nosetests --processes=8 --process-timeout=120 tests/test_binaries.py
-```
+You can also use the `pytest` utility for additional functionality. As of 0.3.3, using the `pytest-xdist` module for parallel testing causes some tests to break, so use it at your own risk. 
 
 ## Event System
 
