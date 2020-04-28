@@ -32,7 +32,8 @@ We're happy to offer bounties of $50, $100, or $200 for contributions to Mantico
 
 ### How does Manticore compare to angr?
 
-Manticore is simpler. It has a smaller codebase, fewer dependencies and features, and an easier learning curve. If you come from a reverse engineering or exploitation background, you may find Manticore intuitive due to its lack of intermediate representation and overall emphasis on staying close to machine abstractions.
+Manticore and Angr are both Python-based symbolic execution engines that provide an API for binary analysis. 
+Broadly speaking, Manticore is simpler. It has a smaller codebase, fewer dependencies and features, and (in our opinion) an easier learning curve. In exchange, Manticore lacks angr's advanced features like CFG recovery, ROP chain building, and binary patching. Manticore does not use any intermediate representation, and overall emphasizes staying close to machine abstractions. Angr, by contrast, raises native instructions to VEX IR, allowing it to support a wide variety of native architectures. Finally, Manticore supports exotic architectures such as the Ethereum Virtual Machine (EVM) and WebAssembly (WASM).
 
 ### Was Manticore part of the Trail of Bits CRS?
 
