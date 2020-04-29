@@ -1,27 +1,20 @@
+## Contributing guidelines
+If you haven't already, please see our [contribution guidelines](https://github.com/trailofbits/manticore/blob/master/CONTRIBUTING.md)
+
 ## Developer Installation
 
 For a dev install that includes dependencies for tests, run:
 
 ```
 git clone https://github.com/trailofbits/manticore.git && cd manticore
-pip3 install --no-binary keystone-engine -e .[dev]
+pip3 install -e ".[dev-noks]"
 ```
 
-Note: That pip command tries to install to the system install directory, which might fail with "Permission Denied". We recommend alternatively using a virtualenv or a user install (`pip3 install --no-binary keystone-engine --user -e .[dev]`; installs everything into ~/.local).
-
-Also note that if your install crashes and you see something like this:
-```
-    building 'keystone' library
-    ../make-share.sh: 21: ../make-share.sh: cmake: not found
-    running install_lib
-    running install_data
-    error: can't copy 'src/build/llvm/lib/libkeystone.so': doesn't exist or not a regular file
-```
-you need to install `cmake` e.g. from your distro package manager.
+The "noks" stands for "No Keystone". The Keystone assembler is only required if you're developing new instructions for a native architecture, and tends to be finicky about installing. If you need it, simply replace the above command with `pip3 install -e ".[dev]"`.
 
 The `-e` flag to pip will install the package in "editable" mode. This means you don't have to reinstall the package after making changes to the source.
 
-
+## Testing
 
 You can run the tests with the commands below. The `unittest` module is built-in to python and can be used to conveniently run tests.
 
