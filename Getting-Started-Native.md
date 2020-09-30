@@ -1,6 +1,6 @@
 # The basics
 
-The following is the simplest possibel Manticore script to analyze a native binary:
+The following is the simplest possible Manticore script to analyze a native binary:
 
 ```Python
 from manticore.native import Manticore
