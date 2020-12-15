@@ -22,7 +22,7 @@ owner_account = m.create_account(balance=1000)
 You can create a contract in manticoreEVM emulated execution environment from its solidity source code. Assigning a `name=` argument will help understanding the logs after. 
 
 ```Python
-contract_account = m.solitidy_create_contract(source_code, owner=owner_account)
+contract_account = m.solidity_create_contract(source_code, owner=owner_account)
 ```
 
 Once you have the contract setup to your liking you can perform functions on the contract by calling the function
