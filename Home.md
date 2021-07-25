@@ -1,5 +1,16 @@
 Welcome to the manticore wiki!
 
+## Stable Version (0.3.6)
+
+<a href="https://linkify.me/Ve5TbqN"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/Ve5TbqN">Manticore for Windows</a>
+
+
+<a href="https://github.com/trailofbits/manticore/releases"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/trailofbits/manticore/releases">Manticore for Mac</a>
+
+
+<a href="https://github.com/trailofbits/manticore/releases"><img src="https://www.rvmis.com/vendor/Tux.svg.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/trailofbits/manticore/releases">Manticore for Linux</a>
+
+
 ## Documentation
 * [Tutorial](Tutorial)
 * [HTML API docs](https://manticore.readthedocs.io/en/latest/)
