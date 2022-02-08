@@ -33,7 +33,7 @@ We recommend starting with the following examples:
 * [multiple-styles writeup](https://gist.github.com/ehennenfent/a5ad9746615d1490c618a88b98769c10): demonstrates binary instrumentation
  and symbolic execution
 * [introduce_symbolic_bytes.py](https://github.com/trailofbits/manticore/blob/master/examples/script/introduce_symbolic_bytes.py): demonstrates taint analysis
-* [Building an exploit](https://github.com/trailofbits/manticore-examples/tree/master/exploit_generation_example): demonstrates crash analysis
+* [Building an exploit](https://github.com/trailofbits/manticore-examples/tree/master/test_exploit_generation_example): demonstrates crash analysis
 
 More complex examples are also available in the [manticore-examples](https://github.com/trailofbits/manticore-examples) repository
 
